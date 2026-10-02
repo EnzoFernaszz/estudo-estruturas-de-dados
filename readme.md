@@ -1,46 +1,72 @@
-# Projeto de Análise de Estruturas de Dados (TADs)
+# Estruturas de Dados em Java
 
-Este projeto contém implementações, testes de desempenho e aplicações práticas de diversas Estruturas de Dados desenvolvidas em Java.
+Projeto acadêmico desenvolvido em equipe, com implementações de pilhas, filas e listas em Java, incluindo estruturas estáticas e dinâmicas.
 
-> **AVISO** > Para garantir que o projeto execute sem erros de compilação ou de pacotes, siga as instruções de configuração via IDE abaixo.
+O repositório reúne implementações das estruturas, aplicações práticas e rotinas de comparação de desempenho.
 
----
+## Contexto e contribuição
 
-## 🛠️ Instruções de Configuração (Recomendado)
+O projeto foi desenvolvido como parte de um trabalho acadêmico sobre estruturas de dados.
 
-Para uma execução segura e correta, recomenda-se o uso do **IntelliJ IDEA** (ou Eclipse).
-1. **Baixar JDK:** Certifique-se que você tem a JDK 21 instalada corretamente em sua máquina, pois essa foi utilizada no desenvolvimento do projeto.
-2. **Criar Projeto:** Abra sua IDE e crie um novo "Java Project" vazio, certificando-se de que Build system (IntelliJ) esteja marcado como "IntelliJ" e JDK como "21".  
-3. **Importar Fontes:** Substitue a pasta `src` deste projeto pela pasta `src` disponibilizada.
+Minha principal contribuição, como Enzo Fernandes Paulino, foi a implementação das estruturas de dados. Também participei, em menor proporção, da documentação e da escrita do artigo associado ao projeto.
 
----
+As aplicações e rotinas de comparação de desempenho fazem parte do trabalho coletivo e não representam exclusivamente minha contribuição.
 
-## 🚀 Como Executar
+## Equipe
 
-O projeto não possui um `Main` único. A execução deve ser feita abrindo a classe desejada e executando, caso ela tenha, o seu método `main` (geralmente clicando no ícone de "Play" ao lado do nome da classe na IDE).
+- [Enzo Fernandes Paulino](https://github.com/EnzoFernaszz)
+- [Enzo Sá](https://github.com/enzomedeiros0109)
 
-### 1. Comparações de Desempenho (TAD vs TAD)
-Localizadas em: `src/analiseComparativa/comparacoes/`
-* **Listas:** `EstaticaVsDuplaEncadeada.java` ou `EstaticaVsSimplesEncadeada.java`
-* **Pilhas:** `EstaticaVsDinamica.java`
+## Organização do repositório
 
-### 2. Testes Individuais (Geração de Dados)
-Localizadas em: `src/analiseComparativa/individuais/`
-* **Fila:** `FilaEstaticaDados.java` ou `FilaDinamicaDados.java`
-* **Pilha:** `PilhaEstaticaDados.java` ou `PilhaDinamicaDados.java`
-* **Listas:** Localizadas nas subpastas `encadeadas` ou `estaticas`.
+- `src/tads/`: implementações das estruturas de dados.
+- `src/analiseComparativa/`: rotinas de geração de dados e comparação de desempenho.
+- `src/aplicacoes/`: aplicações práticas e exemplos.
+- `dados/`: arquivos de dados utilizados nas análises.
 
-### 3. Aplicações Práticas
-Localizadas em: `src/aplicacoes/`
-* **Escalonador de Processos:** `EscolonadorDeProcessos.java`
-* **Simulação de Atendimento:** `SimulacaoAtendimento.java`
-* **Gerenciador de Histórico:** `GerenciadorDeHistorico.java`
-* **Manipulação Recursiva Listas:** `DuplamenteEncadeadaRecursiva.java` e `SimplesmenteEncadeadaRecursiva.java`. Não possui main e apenas modifica os métodos para que usem recursividade
+## Requisitos e configuração
 
----
+O projeto foi desenvolvido com **JDK 21**. As instruções abaixo descrevem a configuração utilizada no IntelliJ IDEA.
 
-## Aviso Importante
+1. Instale o JDK 21.
+2. Baixe ou clone este repositório.
+3. No IntelliJ IDEA, crie um projeto Java vazio.
+4. Selecione o JDK 21 e o sistema de build **IntelliJ**.
+5. Copie o conteúdo da pasta `src` deste repositório para a pasta `src` do projeto recém-criado, preservando as subpastas e as declarações de pacote.
 
- Algumas classes dentro de `aplicacoes` foram projetadas para demonstrar comportamentos específicos (como recursividade em listas), conforme detalhado no relatório.
+Para rotinas que leem ou gravam arquivos, confira os caminhos definidos no código e a localização da pasta `dados`.
 
----
+## Como executar
+
+O projeto não possui um ponto de entrada único. Abra a classe desejada e execute seu método `main`, quando disponível.
+
+### Aplicações práticas
+
+Localizadas em `src/aplicacoes/`:
+
+- `EscolonadorDeProcessos.java`: escalonador de processos.
+- `SimulacaoAtendimento.java`: simulação de atendimento.
+- `GerenciadorDeHistorico.java`: gerenciamento de histórico.
+- `DuplamenteEncadeadaRecursiva.java` e `SimplesmenteEncadeadaRecursiva.java`: exemplos de operações recursivas em listas. Essas classes não possuem método `main`.
+
+### Comparações de desempenho
+
+Localizadas em `src/analiseComparativa/comparacoes/`:
+
+- **Listas:** `EstaticaVsDuplaEncadeada.java` e `EstaticaVsSimplesEncadeada.java`.
+- **Pilhas:** `EstaticaVsDinamica.java`.
+
+### Rotinas individuais de geração de dados
+
+Localizadas em `src/analiseComparativa/individuais/`:
+
+- **Filas:** `FilaEstaticaDados.java` e `FilaDinamicaDados.java`.
+- **Pilhas:** `PilhaEstaticaDados.java` e `PilhaDinamicaDados.java`.
+- **Listas:** classes nas subpastas `encadeadas` e `estaticas`.
+
+## Escopo e limitações
+
+- Este é um projeto acadêmico voltado ao estudo de estruturas de dados.
+- Algumas classes demonstram operações específicas e não podem ser executadas diretamente.
+- As rotinas de comparação de desempenho devem ser interpretadas considerando os dados de entrada, a metodologia e o ambiente de execução. Seus resultados não estabelecem que uma estrutura seja sempre superior a outra.
+- As rotinas de geração de dados e comparação de desempenho não substituem testes de correção das operações.
